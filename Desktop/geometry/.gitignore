@@ -1,0 +1,26 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Executables
+geometry
+geometry.exe
+*.exe
+*.out
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
